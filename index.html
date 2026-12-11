@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tienda de cámaras analógicas, películas y servicios de revelado. Leica, Pentax, Nikon, Rolleiflex y más.">
     <link rel="stylesheet" href="style/style.css">
     <link rel="icon" type="image/ico" href="images/favicon.ico">
-    <title>Inicio - Sitio Prueba</title>
+    <title>Inicio - Coso del Cosito</title>
 </head>
 <body>
     <header>
@@ -14,8 +15,8 @@
         </div>
     </header>
 
-    <nav class="navbar">
-        <a href="index.html">- INICIO -</a>
+    <nav class="navbar" aria-label="Navegación principal">
+        <a href="index.html" aria-current="page">- INICIO -</a>
         <a href="wlog.html">- WLOG -</a>
         <a href="catalogo.html">- CATÁLOGO -</a>
         <a href="servicios.html">- SERVICIOS -</a>
@@ -25,31 +26,35 @@
     </nav>
 
     <main>
-        <div id="contenedor-foto">
-            <img src="https://objectstorage.sa-santiago-1.oraclecloud.com/n/ax2isdqimwmu/b/bucket_jorge/o/dino.jpg" alt="Dinosaurio de juguete">
+        <div class="contenedor-foto">
+            <img src="images/dino.jpg" alt="Dinosaurio de juguete sobre fondo neutro" loading="eager">
         </div>
 
-        <div class="texto-plano">
+        <p class="texto-plano">
             La imagen de abajo abre otro sitio en una pestaña nueva
-        </div>
+        </p>
 
-        <div id="contenedor-foto">
-            <a href="https://museum.lingscars.com/" target="_blank" rel="noopener noreferrer">
-                <img src="images/img1.png" alt="Enlace al museo de Lings Cars">
+        <div class="contenedor-foto">
+            <a href="https://museum.lingscars.com/" target="_blank" rel="noopener noreferrer" aria-label="Abrir museo de Lings Cars en nueva pestaña">
+                <img src="images/img1.png" alt="Enlace al museo de Lings Cars" loading="lazy">
             </a>
         </div>
 
-        <div class="texto-plano">
-            <a href="pagina_dos.html">Página dos... abre en la misma pestaña</a>
-        </div>
+        <p class="texto-plano">
+            <a href="catalogo.html">Ver catálogo completo</a>
+        </p>
 
         <div class="boton-volver">
-            <button type="button" onclick="window.history.back();">Volver</button>
+            <button type="button" onclick="history.length > 1 ? history.back() : location.href='index.html';">Volver</button>
         </div>
     </main>
 
     <footer>
-        <h3>Los pies - FOOTER</h3>
+        <h3>Los pies - FOOTER &copy; <span id="anio"></span></h3>
     </footer>
+
+    <script>
+        document.getElementById('anio').textContent = new Date().getFullYear();
+    </script>
 </body>
-</html> 
+</html>

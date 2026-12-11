@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicios de revelado, copiado y escaneo de película fotográfica analógica.">
     <link rel="icon" type="image/ico" href="images/favicon.ico">
     <link rel="stylesheet" href="style/style.css">
-    <title>Servicios</title>
+    <title>Servicios - Coso del Cosito</title>
 </head>
 <body>
     <header>
@@ -14,11 +15,11 @@
         </div>
     </header>
 
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Navegación principal">
         <a href="index.html">- INICIO -</a>
         <a href="wlog.html">- WLOG -</a>
         <a href="catalogo.html">- CATÁLOGO -</a>
-        <a href="servicios.html">- SERVICIOS -</a>
+        <a href="servicios.html" aria-current="page">- SERVICIOS -</a>
         <a href="list.html">- LISTAS -</a>
         <a href="contacto.html">- CONTACTO -</a>
         <a href="login.html">- LOGIN -</a>
@@ -26,7 +27,7 @@
 
     <main>
         <div class="contenedor-tarjeta">
-            <img src="images/services/film.jfif" alt="Revelado de película" class="imagen-esquina">
+            <img src="images/services/film.jfif" alt="Revelado de película" class="imagen-esquina" loading="lazy">
             <div class="contenido-texto">
                 <h3>Revelado de película</h3>
                 <p>Servicio de revelado con proceso cuidadoso y prolijo en la manipulación de la película. Disponible para blanco y negro (D-76), color (C-41) o diapositiva (E-6).</p>
@@ -35,7 +36,7 @@
         </div>
 
         <div class="contenedor-tarjeta">
-            <img src="images/services/printing.jfif" alt="Copiado e impresión analógica" class="imagen-esquina">
+            <img src="images/services/printing.jfif" alt="Copiado e impresión analógica" class="imagen-esquina" loading="lazy">
             <div class="contenido-texto">
                 <h3>Copiado e impresión fotográfica</h3>
                 <p>Ampliaciones artesanales en cuarto oscuro sobre papel RC o fibra de alta calidad, con control manual de contraste y exposición.</p>
@@ -44,7 +45,7 @@
         </div>
 
         <div class="contenedor-tarjeta">
-            <img src="images/services/scanning.jfif" alt="Escaneo de negativos" class="imagen-esquina">
+            <img src="images/services/scanning.jfif" alt="Escaneo de negativos" class="imagen-esquina" loading="lazy">
             <div class="contenido-texto">
                 <h3>Escaneo de negativos</h3>
                 <p>Digitalización en alta resolución de rollos de 35mm y formato medio (120) con corrección de color y entrega en formato TIFF o JPEG.</p>
@@ -53,12 +54,16 @@
         </div>
 
         <div class="boton-volver">
-            <button type="button" onclick="window.history.back();">Volver</button>
+            <button type="button" onclick="history.length > 1 ? history.back() : location.href='index.html';">Volver</button>
         </div>
     </main>
 
     <footer>
-        <h3>Los pies - FOOTER</h3>
+        <h3>Los pies - FOOTER &copy; <span id="anio"></span></h3>
     </footer>
+
+    <script>
+        document.getElementById('anio').textContent = new Date().getFullYear();
+    </script>
 </body>
 </html>

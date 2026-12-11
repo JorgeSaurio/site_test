@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo de cámaras analógicas 35mm y 120, y películas de fotografía.">
     <link rel="stylesheet" href="style/style.css">
     <link rel="icon" type="image/ico" href="images/favicon.ico">
-    <title>Catálogo</title>
+    <title>Catálogo - Coso del Cosito</title>
 </head>
 <body>
     <header>
@@ -14,10 +15,10 @@
         </div>
     </header>
 
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Navegación principal">
         <a href="index.html">- INICIO -</a>
         <a href="wlog.html">- WLOG -</a>
-        <a href="catalogo.html">- CATÁLOGO -</a>
+        <a href="catalogo.html" aria-current="page">- CATÁLOGO -</a>
         <a href="servicios.html">- SERVICIOS -</a>
         <a href="list.html">- LISTAS -</a>
         <a href="contacto.html">- CONTACTO -</a>
@@ -25,141 +26,169 @@
     </nav>
 
     <main>
-        <section>
+        <section aria-labelledby="titulo-camaras">
             <div class="encabezado-dos">
-                <h2>Mini catálogo cámaras 35mm y 120</h2>
+                <h2 id="titulo-camaras">Mini catálogo cámaras 35mm y 120</h2>
             </div>
 
             <div class="catalogo">
                 <article class="producto">
-                    <img src="images/cameras/leica_m3.jpg" alt="Leica M3">
+                    <img src="images/cameras/leica_m3.jpg" alt="Leica M3" loading="lazy">
                     <h3>Leica M3</h3>
                     <p class="precio">$1.499.990</p>
-                    <button type="button" class="btn">Comprar</button>
+                    <button type="button" class="btn" data-producto="Leica M3">Comprar</button>
                 </article>
 
                 <article class="producto">
-                    <img src="images/cameras/leica_m6.jfif" alt="Leica M6">
+                    <img src="images/cameras/leica_m6.jfif" alt="Leica M6" loading="lazy">
                     <h3>Leica M6</h3>
                     <p class="precio">$1.999.990</p>
-                    <button type="button" class="btn">Comprar</button>
+                    <button type="button" class="btn" data-producto="Leica M6">Comprar</button>
                 </article>
 
                 <article class="producto">
-                    <img src="images/cameras/pentax_mx.webp" alt="Pentax MX">
+                    <img src="images/cameras/pentax_mx.webp" alt="Pentax MX" loading="lazy">
                     <h3>Pentax MX</h3>
                     <p class="precio">$299.990</p>
-                    <button type="button" class="btn">Comprar</button>
+                    <button type="button" class="btn" data-producto="Pentax MX">Comprar</button>
                 </article>
 
                 <article class="producto">
-                    <img src="images/cameras/pentax_k1000.jfif" alt="Pentax K1000">
+                    <img src="images/cameras/pentax_k1000.jfif" alt="Pentax K1000" loading="lazy">
                     <h3>Pentax K1000</h3>
                     <p class="precio">$349.990</p>
-                    <button type="button" class="btn">Comprar</button>
+                    <button type="button" class="btn" data-producto="Pentax K1000">Comprar</button>
                 </article>
 
                 <article class="producto">
-                    <img src="images/cameras/nikon_f3.webp" alt="Nikon F3">
+                    <img src="images/cameras/nikon_f3.webp" alt="Nikon F3" loading="lazy">
                     <h3>Nikon F3</h3>
                     <p class="precio">$499.990</p>
-                    <button type="button" class="btn">Comprar</button>
+                    <button type="button" class="btn" data-producto="Nikon F3">Comprar</button>
                 </article>
 
                 <article class="producto">
-                    <img src="images/cameras/nikon_fm2.webp" alt="Nikon FM2">
+                    <img src="images/cameras/nikon_fm2.webp" alt="Nikon FM2" loading="lazy">
                     <h3>Nikon FM2</h3>
                     <p class="precio">$449.990</p>
-                    <button type="button" class="btn">Comprar</button>
+                    <button type="button" class="btn" data-producto="Nikon FM2">Comprar</button>
                 </article>
 
                 <article class="producto">
-                    <img src="images/cameras/yashica_mat124.jpg" alt="Yashica Mat 124">
+                    <img src="images/cameras/yashica_mat124.jpg" alt="Yashica Mat 124" loading="lazy">
                     <h3>Yashica Mat 124 (120)</h3>
                     <p class="precio">$389.990</p>
-                    <button type="button" class="btn">Comprar</button>
+                    <button type="button" class="btn" data-producto="Yashica Mat 124">Comprar</button>
                 </article>
 
                 <article class="producto">
-                    <img src="images/cameras/rolleiflex_28.webp" alt="Rolleiflex 2.8F">
+                    <img src="images/cameras/rolleiflex_28.webp" alt="Rolleiflex 2.8F" loading="lazy">
                     <h3>Rolleiflex 2.8F (120)</h3>
                     <p class="precio">$1.499.990</p>
-                    <button type="button" class="btn">Comprar</button>
+                    <button type="button" class="btn" data-producto="Rolleiflex 2.8F">Comprar</button>
                 </article>
             </div>
         </section>
 
-        <section>
+        <section aria-labelledby="titulo-peliculas">
             <div class="encabezado-dos">
-                <h2>Mini catálogo películas 35mm y 120</h2>
+                <h2 id="titulo-peliculas">Mini catálogo películas 35mm y 120</h2>
             </div>
 
             <div class="catalogo">
                 <article class="producto">
-                    <img src="images/film/fuji_c200.jpg" alt="Fujifilm C200">
+                    <img src="images/film/fuji_c200.jpg" alt="Fujifilm C200" loading="lazy">
                     <h3>Fujifilm C200</h3>
                     <p class="precio">$4.990</p>
-                    <button type="button" class="btn">Comprar</button>
+                    <button type="button" class="btn" data-producto="Fujifilm C200">Comprar</button>
                 </article>
 
                 <article class="producto">
-                    <img src="images/film/fuji_pro_400h.jfif" alt="Fujifilm PRO 400H">
+                    <img src="images/film/fuji_pro_400h.jfif" alt="Fujifilm PRO 400H" loading="lazy">
                     <h3>Fujifilm PRO 400H</h3>
                     <p class="precio">$12.990</p>
-                    <button type="button" class="btn">Comprar</button>
+                    <button type="button" class="btn" data-producto="Fujifilm PRO 400H">Comprar</button>
                 </article>
 
                 <article class="producto">
-                    <img src="images/film/ilford_fp4_125.webp" alt="Ilford FP4 Plus 125">
+                    <img src="images/film/ilford_fp4_125.webp" alt="Ilford FP4 Plus 125" loading="lazy">
                     <h3>Ilford FP4 Plus 125</h3>
                     <p class="precio">$8.990</p>
-                    <button type="button" class="btn">Comprar</button>
+                    <button type="button" class="btn" data-producto="Ilford FP4 Plus 125">Comprar</button>
                 </article>
 
                 <article class="producto">
-                    <img src="images/film/ilford_hp5_400.jfif" alt="Ilford HP5 Plus 400">
+                    <img src="images/film/ilford_hp5_400.jfif" alt="Ilford HP5 Plus 400" loading="lazy">
                     <h3>Ilford HP5 Plus 400</h3>
                     <p class="precio">$9.990</p>
-                    <button type="button" class="btn">Comprar</button>
+                    <button type="button" class="btn" data-producto="Ilford HP5 Plus 400">Comprar</button>
                 </article>
 
                 <article class="producto">
-                    <img src="images/film/kodak_tmax_400.jfif" alt="Kodak T-Max 400">
+                    <img src="images/film/kodak_tmax_400.jfif" alt="Kodak T-Max 400" loading="lazy">
                     <h3>Kodak T-Max 400</h3>
                     <p class="precio">$9.990</p>
-                    <button type="button" class="btn">Comprar</button>
+                    <button type="button" class="btn" data-producto="Kodak T-Max 400">Comprar</button>
                 </article>
 
                 <article class="producto">
-                    <img src="images/film/kodak_trix-400.jfif" alt="Kodak Tri-X 400">
+                    <img src="images/film/kodak_trix-400.jfif" alt="Kodak Tri-X 400" loading="lazy">
                     <h3>Kodak Tri-X 400</h3>
                     <p class="precio">$9.990</p>
-                    <button type="button" class="btn">Comprar</button>
+                    <button type="button" class="btn" data-producto="Kodak Tri-X 400">Comprar</button>
                 </article>
 
                 <article class="producto">
-                    <img src="images/film/kodak_colorgold_200.jpg" alt="Kodak Gold 200">
+                    <img src="images/film/kodak_colorgold_200.jpg" alt="Kodak Gold 200" loading="lazy">
                     <h3>Kodak Gold 200</h3>
                     <p class="precio">$6.990</p>
-                    <button type="button" class="btn">Comprar</button>
+                    <button type="button" class="btn" data-producto="Kodak Gold 200">Comprar</button>
                 </article>
 
                 <article class="producto">
-                    <img src="images/film/kodak_colorplus_200.webp" alt="Kodak ColorPlus 200">
+                    <img src="images/film/kodak_colorplus_200.webp" alt="Kodak ColorPlus 200" loading="lazy">
                     <h3>Kodak ColorPlus 200</h3>
                     <p class="precio">$5.990</p>
-                    <button type="button" class="btn">Comprar</button>
+                    <button type="button" class="btn" data-producto="Kodak ColorPlus 200">Comprar</button>
                 </article>
             </div>
         </section>
 
         <div class="boton-volver">
-            <button type="button" onclick="window.history.back();">Volver</button>
+            <button type="button" onclick="history.length > 1 ? history.back() : location.href='index.html';">Volver</button>
         </div>
     </main>
 
     <footer>
-        <h3>Los pies - FOOTER</h3>
+        <h3>Los pies - FOOTER &copy; <span id="anio"></span></h3>
     </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script>
+        document.getElementById('anio').textContent = new Date().getFullYear();
+
+        // Feedback al pulsar "Comprar"
+        const toast = document.getElementById('toast');
+        let toastTimer;
+
+        document.querySelectorAll('.producto .btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const nombre = btn.dataset.producto || 'Producto';
+                toast.textContent = `Añadido: ${nombre}`;
+                toast.classList.add('visible');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => toast.classList.remove('visible'), 2000);
+
+                // Feedback visual en el botón
+                btn.textContent = '¡Agregado!';
+                btn.classList.add('agregado');
+                setTimeout(() => {
+                    btn.textContent = 'Comprar';
+                    btn.classList.remove('agregado');
+                }, 1500);
+            });
+        });
+    </script>
 </body>
 </html>

@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Datos de contacto: dirección, correo electrónico e Instagram.">
     <link rel="icon" type="image/ico" href="images/favicon.ico">
     <link rel="stylesheet" href="style/style.css">
-    <title>Contacto</title>
+    <title>Contacto - Coso del Cosito</title>
 </head>
 <body>
     <header>
@@ -14,45 +15,49 @@
         </div>
     </header>
 
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Navegación principal">
         <a href="index.html">- INICIO -</a>
         <a href="wlog.html">- WLOG -</a>
         <a href="catalogo.html">- CATÁLOGO -</a>
         <a href="servicios.html">- SERVICIOS -</a>
         <a href="list.html">- LISTAS -</a>
-        <a href="contacto.html">- CONTACTO -</a>
+        <a href="contacto.html" aria-current="page">- CONTACTO -</a>
         <a href="login.html">- LOGIN -</a>
     </nav>
 
     <main>
         <div class="contenedor-tarjeta">
-            <img src="images/icon/icons8-dirección-100.png" alt="Icono de dirección" class="imagen-esquina-contacto">
+            <img src="images/icon/icons8-dirección-100.png" alt="" aria-hidden="true" class="imagen-esquina-contacto" loading="lazy">
             <div class="contenido-texto-contacto">
                 <p>Calle Siempre Viva #742</p>
             </div>
         </div>
 
         <div class="contenedor-tarjeta">
-            <img src="images/icon/icons8-correo-100.png" alt="Icono de correo electrónico" class="imagen-esquina-contacto">
+            <img src="images/icon/icons8-correo-100.png" alt="" aria-hidden="true" class="imagen-esquina-contacto" loading="lazy">
             <div class="contenido-texto-contacto">
                 <p><a href="mailto:hola@cosodelcosito.cl">hola@cosodelcosito.cl</a></p>
             </div>
         </div>
 
         <div class="contenedor-tarjeta">
-            <img src="images/icon/icons8-instagram-100.png" alt="Icono de Instagram" class="imagen-esquina-contacto">
+            <img src="images/icon/icons8-instagram-100.png" alt="" aria-hidden="true" class="imagen-esquina-contacto" loading="lazy">
             <div class="contenido-texto-contacto">
-                <p>@cosodelcosito</p>
+                <p><a href="https://instagram.com/cosodelcosito" target="_blank" rel="noopener noreferrer">@cosodelcosito</a></p>
             </div>
         </div>
 
         <div class="boton-volver">
-            <button type="button" onclick="window.history.back();">Volver</button>
+            <button type="button" onclick="history.length > 1 ? history.back() : location.href='index.html';">Volver</button>
         </div>
     </main>
 
     <footer>
-        <h3>Los pies - FOOTER</h3>
+        <h3>Los pies - FOOTER &copy; <span id="anio"></span></h3>
     </footer>
+
+    <script>
+        document.getElementById('anio').textContent = new Date().getFullYear();
+    </script>
 </body>
 </html>

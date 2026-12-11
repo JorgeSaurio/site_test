@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blog sobre fotografía analógica: técnicas, experiencias y reflexiones.">
     <link rel="icon" type="image/ico" href="images/favicon.ico">
     <link rel="stylesheet" href="style/style.css">
-    <title>Wlog</title>
+    <title>Wlog - Coso del Cosito</title>
 </head>
 <body>
     <header>
@@ -14,9 +15,9 @@
         </div>
     </header>
 
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Navegación principal">
         <a href="index.html">- INICIO -</a>
-        <a href="wlog.html">- WLOG -</a>
+        <a href="wlog.html" aria-current="page">- WLOG -</a>
         <a href="catalogo.html">- CATÁLOGO -</a>
         <a href="servicios.html">- SERVICIOS -</a>
         <a href="list.html">- LISTAS -</a>
@@ -26,18 +27,20 @@
 
     <main>
         <div class="contenedor-texto">
-            <article class="bloque texto-derecha">
+            <article class="bloque">
+                <h2>La magia del grano</h2>
                 <p>
                     Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
                 </p>
                 <p>
-                    Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+                    Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.
                 </p>
             </article>
 
-            <article class="bloque texto-izquierda">
+            <article class="bloque">
+                <h2>Revelar en casa</h2>
                 <p>
-                    Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
+                    Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
                 </p>
                 <p>
                     Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?
@@ -45,17 +48,21 @@
             </article>
         </div>
 
-        <div id="contenedor-foto">
-            <img src="images/dino.jpg" alt="Dinosaurio en contenedor">
+        <div class="contenedor-foto">
+            <img src="images/dino.jpg" alt="Dinosaurio en contenedor" loading="lazy">
         </div>
 
         <div class="boton-volver">
-            <button type="button" onclick="window.history.back();">Volver</button>
+            <button type="button" onclick="history.length > 1 ? history.back() : location.href='index.html';">Volver</button>
         </div>
     </main>
 
     <footer>
-        <h3>Los pies - FOOTER</h3>
+        <h3>Los pies - FOOTER &copy; <span id="anio"></span></h3>
     </footer>
+
+    <script>
+        document.getElementById('anio').textContent = new Date().getFullYear();
+    </script>
 </body>
 </html>

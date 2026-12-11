@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ejemplos de listas HTML: desordenada, ordenada y de definición.">
     <link rel="icon" type="image/ico" href="images/favicon.ico">
     <link rel="stylesheet" href="style/style.css">
-    <title>Listas</title>
+    <title>Listas - Coso del Cosito</title>
 </head>
 <body>
     <header>
@@ -14,12 +15,12 @@
         </div>
     </header>
 
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Navegación principal">
         <a href="index.html">- INICIO -</a>
         <a href="wlog.html">- WLOG -</a>
         <a href="catalogo.html">- CATÁLOGO -</a>
         <a href="servicios.html">- SERVICIOS -</a>
-        <a href="list.html">- LISTAS -</a>
+        <a href="list.html" aria-current="page">- LISTAS -</a>
         <a href="contacto.html">- CONTACTO -</a>
         <a href="login.html">- LOGIN -</a>
     </nav>
@@ -38,18 +39,21 @@
         </div>
 
         <div class="listas">
+            <h3>Animales</h3>
             <ul class="lista-desordenada">
                 <li>Perros</li>
                 <li>Gatos</li>
                 <li>Conejos</li>
             </ul>
 
+            <h3>Preparación de un completo</h3>
             <ol class="lista-ordenada">
                 <li>Abrimos el pan</li>
                 <li>Ponemos ingredientes: vienesa, tomate, palta, mayo</li>
                 <li>Procedemos a comer el completito</li>
             </ol>
 
+            <h3>Glosario sánguchero</h3>
             <dl class="lista-definicion">
                 <dt>Completo Italiano</dt>
                 <dd>Manjar divino hecho para salvar a la humanidad.</dd>
@@ -59,12 +63,16 @@
         </div>
 
         <div class="boton-volver">
-            <button type="button" onclick="window.history.back();">Volver</button>
+            <button type="button" onclick="history.length > 1 ? history.back() : location.href='index.html';">Volver</button>
         </div>
     </main>
 
     <footer>
-        <h3>Los pies - FOOTER</h3>
+        <h3>Los pies - FOOTER &copy; <span id="anio"></span></h3>
     </footer>
+
+    <script>
+        document.getElementById('anio').textContent = new Date().getFullYear();
+    </script>
 </body>
 </html>
