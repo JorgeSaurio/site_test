@@ -1,58 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel ="stylesheet" href="/style/style.css">
+    <link rel="stylesheet" href="style/style.css">
     <link rel="icon" type="image/ico" href="images/favicon.ico">
-    <title>Sitio prueba</title>
+    <title>Inicio - Sitio Prueba</title>
 </head>
 <body>
-
     <header>
         <div class="cabecera">
-        
             <h1>INICIO</h1>
         </div>
-
     </header>
 
     <nav class="navbar">
-        <a href="index.html"> - INICIO - </a>
-        <a href="wlog.html"> - WLOG - </a>
-        <a href="catalogo.html"> - CATÁLOGO - </a>
-        <a href="servicios.html"> - SERVICIOS - </a>
-        <a href="contacto"> - CONTACTO - </a>
-        <a href="login.html"> - LOGIN - </a>
+        <a href="index.html">- INICIO -</a>
+        <a href="wlog.html">- WLOG -</a>
+        <a href="catalogo.html">- CATÁLOGO -</a>
+        <a href="servicios.html">- SERVICIOS -</a>
+        <a href="list.html">- LISTAS -</a>
+        <a href="contacto.html">- CONTACTO -</a>
+        <a href="login.html">- LOGIN -</a>
     </nav>
 
-    <div id="contenedor-foto">
-        <img src="https://objectstorage.sa-santiago-1.oraclecloud.com/n/ax2isdqimwmu/b/bucket_jorge/o/dino.jpg" alt="imagen insertada en un contenedor">
-    </div>
-    <div class="texto-plano">
-        Imagen de abajo manda a otro sitio en pestaña nueva
-    </div>
-    <div id="contenedor-foto">
-        <a href="https://museum.lingscars.com/" target="_blank"> 
-            <img src="/images/img1.png" alt="imagen insertada en un contenedor">
-        </a>
-    </div>
+    <main>
+        <div id="contenedor-foto">
+            <img src="https://objectstorage.sa-santiago-1.oraclecloud.com/n/ax2isdqimwmu/b/bucket_jorge/o/dino.jpg" alt="Dinosaurio de juguete">
+        </div>
 
-    <br> <br> <br>
-    
-    <div class="texto-plano">
-        <a href="pagina_dos.html">página dos... abre en la misma pestaña</a>
-    </div>
+        <div class="texto-plano">
+            La imagen de abajo abre otro sitio en una pestaña nueva
+        </div>
 
-    <div class="boton-volver">
-        <button type="button" onclick="window.history.back();">
-            Volver
-        </button>
-    </div>
-    
+        <div id="contenedor-foto">
+            <a href="https://museum.lingscars.com/" target="_blank" rel="noopener noreferrer">
+                <img src="images/img1.png" alt="Enlace al museo de Lings Cars">
+            </a>
+        </div>
 
+        <div class="texto-plano">
+            <a href="pagina_dos.html">Página dos... abre en la misma pestaña</a>
+        </div>
 
-
+        <div class="boton-volver">
+            <button type="button" onclick="window.history.back();">Volver</button>
+        </div>
+    </main>
 
     <footer>
         <h3>Los pies - FOOTER</h3>
