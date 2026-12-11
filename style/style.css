@@ -70,7 +70,7 @@ main {
 .encabezado-dos {
   color: var(--color-primario);
   text-align: center;
-  margin-top: 30px;
+  margin-top: 20px;
 }
 
 /* Imágenes destacadas (Index y Wlog) */
@@ -101,6 +101,11 @@ main {
   font-size: 1.1rem;
   border-radius: 6px;
   text-align: center;
+}
+
+.texto-plano a {
+  color: #150240;
+  font-weight: bold;
 }
 
 /* Catálogo */
@@ -214,14 +219,21 @@ main {
   color: #5d0000;
 }
 
+.contenido-texto-contacto a {
+  color: #5d0000;
+  text-decoration: none;
+}
+
+.contenido-texto-contacto a:hover {
+  text-decoration: underline;
+}
+
 /* Wlog (Columnas) */
 .contenedor-texto {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
-  padding: 20px;
-  max-width: 1100px;
-  margin: 0 auto;
+  padding: 10px 0;
 }
 
 .bloque {
@@ -272,7 +284,7 @@ main {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 50px 20px;
+  padding: 40px 20px;
 }
 
 .mi-formulario {
@@ -322,7 +334,7 @@ main {
 
 /* Botón Volver y Footer */
 .boton-volver {
-  margin: 20px auto;
+  margin: 30px auto 10px;
   text-align: center;
 }
 
